@@ -1,0 +1,7 @@
+.showOnHover {
+  display: none;
+}
+
+.container:hover .showOnHover {
+  display: block;
+}
